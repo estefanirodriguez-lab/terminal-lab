@@ -1,4 +1,4 @@
- # !/ bin / bash
+ #!/bin/bash
  # explorar - sistema . sh - Recorre la jerarquia del sistema y la documenta
  # Autor : Nombre Apellido
  # Fecha : 2026 -02 -15
