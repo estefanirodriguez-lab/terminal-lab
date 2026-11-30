@@ -1,0 +1,63 @@
+=== / etc === 
+/ etc guarda archivos de configuracion del sistema en texto plano .
+/:
+total 9940
+-rw-r--r--  1 JAZMIN 197121   18765 Oct 26 15:03 LICENSE.txt
+-rw-r--r--  1 JAZMIN 197121  322244 Oct 26 15:03 ReleaseNotes.html
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 bin
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 cmd
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 dev
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 etc
+-rwxr-xr-x  1 JAZMIN 197121  136520 Oct 26 14:34 git-bash.exe
+-rwxr-xr-x  1 JAZMIN 197121  136008 Oct 26 14:34 git-cmd.exe
+dr-xr-xr-x 11 JAZMIN 197121       0 Nov 30 17:23 proc
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 30 17:21 tmp
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:32 ucrt64
+-rw-r--r--  1 JAZMIN 197121 2388500 Nov 23 22:33 unins000.dat
+-rwxr-xr-x  1 JAZMIN 197121 6933192 Nov 23 22:32 unins000.exe
+-rw-r--r--  1 JAZMIN 197121   25372 Nov 23 22:33 unins000.msg
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 usr
+  
+
+=== / var === 
+/ var guarda datos que cambian : registros , colas y caches .
+/:
+total 9.8M
+-rw-r--r--  1 JAZMIN 197121  19K Oct 26 15:03 LICENSE.txt
+-rw-r--r--  1 JAZMIN 197121 315K Oct 26 15:03 ReleaseNotes.html
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:33 bin
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:33 cmd
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:33 dev
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:33 etc
+-rwxr-xr-x  1 JAZMIN 197121 134K Oct 26 14:34 git-bash.exe
+-rwxr-xr-x  1 JAZMIN 197121 133K Oct 26 14:34 git-cmd.exe
+dr-xr-xr-x 11 JAZMIN 197121    0 Nov 30 17:23 proc
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 30 17:21 tmp
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:32 ucrt64
+-rw-r--r--  1 JAZMIN 197121 2.3M Nov 23 22:33 unins000.dat
+-rwxr-xr-x  1 JAZMIN 197121 6.7M Nov 23 22:32 unins000.exe
+-rw-r--r--  1 JAZMIN 197121  25K Nov 23 22:33 unins000.msg
+drwxr-xr-x  1 JAZMIN 197121    0 Nov 23 22:33 usr
+  
+
+=== / home === 
+/ home contiene un subdirectorio por usuario con sus archivos personales .
+/:
+total 9940
+-rw-r--r--  1 JAZMIN 197121   18765 Oct 26 15:03 LICENSE.txt
+-rw-r--r--  1 JAZMIN 197121  322244 Oct 26 15:03 ReleaseNotes.html
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 bin
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 cmd
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 dev
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 etc
+-rwxr-xr-x  1 JAZMIN 197121  136520 Oct 26 14:34 git-bash.exe
+-rwxr-xr-x  1 JAZMIN 197121  136008 Oct 26 14:34 git-cmd.exe
+dr-xr-xr-x 10 JAZMIN 197121       0 Nov 30 17:23 proc
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 30 17:21 tmp
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:32 ucrt64
+-rw-r--r--  1 JAZMIN 197121 2388500 Nov 23 22:33 unins000.dat
+-rwxr-xr-x  1 JAZMIN 197121 6933192 Nov 23 22:32 unins000.exe
+-rw-r--r--  1 JAZMIN 197121   25372 Nov 23 22:33 unins000.msg
+drwxr-xr-x  1 JAZMIN 197121       0 Nov 23 22:33 usr
+  
+
