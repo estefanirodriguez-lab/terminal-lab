@@ -1,0 +1,14 @@
+
+*~
+*.swp
+*.tmp
+*.bak
+# salidas generadas por los scripts
+salida/
+organized/
+respaldos/
+# no excluir *.log;los .log de entrada de los capastones SI se versionan.
+# Archivos comprimidos generados
+respaldo-*.tar.gz
+# credenciales
+.env
