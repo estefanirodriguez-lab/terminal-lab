@@ -1,0 +1,9 @@
+=== Sistema === 
+MINGW64_NT-10.0-26300 DESKTOP-AQLIDSK 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+ === Usuario === 
+JAZMIN
+uid=197611(JAZMIN) gid=197121 groups=197121
+197121
+=== Disco === 
+Filesystem                                  Size  Used Avail Use% Mounted on
+C:/Users/JAZMIN/AppData/Local/Programs/Git  476G  404G   73G  85% /
