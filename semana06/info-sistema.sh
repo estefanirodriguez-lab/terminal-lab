@@ -1,4 +1,4 @@
-# !/bin/bash
+#!/bin/bash
 # info - sistema . sh - Reporte del sistema con opciones -u, -d y -h
 # Autor : ESTEFANI RODRIGUEZ
 # Fecha : 2026 -11-30
@@ -8,7 +8,7 @@
 set -euo pipefail
 
 uso () {
-echo "Uso : $0 [-u] [-d] [-h]" >&2
+echo "Uso: $0 [-u] [-d] [-h]" >&2
 echo " sin argumentos resumen general del sistema" >&2
 echo " -u              datos del usuario" >&2
 echo " -d              uso de disco" >&2
@@ -30,5 +30,12 @@ case "$OPCION" in
  uptime -p
  free -h | head -n 2
  ;;
+-u)
+echo " === Usuario === "
+whoami
+id
+groups
+;;
  esac
+
  exit 0
