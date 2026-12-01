@@ -8,8 +8,14 @@
 LOG="acceso.log"
 echo "=== Top 5 IP con mas peticiones === "
 # La IP es el campo 1 de cada linea
-awk '{ print $1}' "$LOG" | sort | uniq -c | sort -nr | head -n 5
+awk '{print $1}' "$LOG" | sort | uniq -c | sort -nr | head -n 5
 echo ""
 echo "=== Conteo por codigo de estado === "
 # El estado es el campo 9 en el formato Apache usado aqui
-awk '{ print $9}' "$LOG" | sort | uniq -c | sort -n
+awk '{print $9}' "$LOG" | sort | uniq -c | sort -n
+ 
+echo ""
+echo "===lineas con error 500 ==="
+#Los espacios alrededor de 500 evitan coincidir con tamanos o rutas
+grep " 500 " "$LOG" || echo  "(ninguna)"
+
