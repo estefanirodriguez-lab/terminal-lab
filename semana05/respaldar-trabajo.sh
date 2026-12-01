@@ -1,4 +1,4 @@
-# !/ bin / bash
+#!/bin/bash
 # respaldar - trabajo .sh - Respalda los archivos modificados en los ultimos N dias
 # Autor : ESTEFANI RODRIGUEZ
 # Fecha : 2026 -11 -30
@@ -18,3 +18,10 @@ RUTA="$DEST/$NOMBRE"
  find . -type f -mtime -${DIAS} \
       ! -name "*.tmp" ! -name "*~" ! -path "./respaldos/*" -print0 \
    | tar --null -czf "$RUTA" --files-from=-
+# Informe
+CUENTA=$(tar -tzf "$RUTA" | wc -l)
+TAM=$(du -h "$RUTA" | cut -f1)
+echo "Dias considerados: $DIAS"
+echo "Archivos respaldados: $CUENTA"
+echo "Tamano del paquete: $TAM"
+echo "Paquete: $RUTA"
