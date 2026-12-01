@@ -7,9 +7,14 @@
 # excluyendo temporales y los respaldos anteriores .
 set -euo pipefail
 # Directorio real del script , para que funcione tambien instalado en ~/ bin
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd )"
-DIAS="${1:-7} "
-DEST="$SCRIPT_DIR/respaldos "
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DIAS="${1:-7}"
+DEST="$SCRIPT_DIR/respaldos"
 mkdir -p "$DEST"
-NOMBRE="respaldo -$( date +%F).tar.gz"
+NOMBRE="respaldo-$( date +%F).tar.gz"
 RUTA="$DEST/$NOMBRE"
+# Busca los archivos recientes y se los entrega a tar por la entrada estandar
+ cd "$SCRIPT_DIR"
+ find . -type f -mtime -${DIAS} \
+      ! -name "*.tmp" ! -name "*~" ! -path "./respaldos/*" -print0 \
+   | tar --null -czf "$RUTA" --files-from=-
